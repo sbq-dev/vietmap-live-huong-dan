@@ -25,3 +25,5 @@ Một số đợt khuyến mãi có tặng Omni khi mua Pro. Xem khuyến mãi h
 ## Hiểu đúng về mã bản quyền
 
 Mã nhập **một lần**, đi theo số điện thoại đăng ký, mỗi lúc chỉ dùng trên một điện thoại. Chi tiết: [Kích hoạt Vietmap Live](kich-hoat.md).
+
+Xem các gói Vietmap Live Pro, Plus đang bán tại [trang Vietmap trên ShopBanQuyen.Com](https://shopbanquyen.com/thuong-hieu/vietmap/).
