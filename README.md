@@ -13,6 +13,17 @@ Tổng hợp hướng dẫn dùng **Vietmap Live** (Pro, Plus, Omni) trên đi�
 | Xem còn hạn bao lâu, gia hạn | [Kiểm tra hạn sử dụng](https://shopbanquyen.com/cach-kiem-tra-han-su-dung-vietmap-live/), [Gia hạn](https://shopbanquyen.com/gia-han-vietmap-live/) và [tóm tắt](docs/han-su-dung-va-gia-han.md) |
 | Đăng nhập trên điện thoại mới | [Đăng nhập Vietmap Live Pro trên điện thoại mới](https://shopbanquyen.com/dang-nhap-vietmap-live-pro-tren-dien-thoai-moi/) |
 
+## Mua và gia hạn Vietmap Live
+
+| Gói | Dành cho |
+|---|---|
+| [Vietmap Live Pro 1 năm](https://shopbanquyen.com/vietmap-live-pro-1-nam/) | Điện thoại, Apple CarPlay, Android Auto |
+| [Vietmap Live Pro 2 năm](https://shopbanquyen.com/mua-vietmap-live-pro-2-nam/) | Như trên, dùng lâu hơn |
+| [Vietmap Live Plus 2 năm](https://shopbanquyen.com/vietmap-live-plus-2-nam/) | Điện thoại, màn hình Android ô tô |
+| [Vietmap Live Plus 3 năm](https://shopbanquyen.com/vietmap-live-plus-3-nam/) | Như trên, dùng lâu hơn |
+
+Không chắc chọn bản nào? Xem [Pro và Plus khác nhau thế nào](docs/pro-va-plus.md).
+
 ## Tính năng và cách dùng
 
 - [Hướng dẫn sử dụng cho người mới](https://shopbanquyen.com/thiet-lap-vietmap-live-cho-nguoi-moi/)

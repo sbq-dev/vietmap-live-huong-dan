@@ -25,4 +25,4 @@ Hướng dẫn đầy đủ: [Gia hạn Vietmap Live Pro, Plus khi hết hạn](
 
 Hỗ trợ: [Zalo 0976 088 229](https://zalo.me/0976088229).
 
-Các gói Vietmap Live Pro, Plus dùng để gia hạn có tại [trang Vietmap trên ShopBanQuyen.Com](https://shopbanquyen.com/thuong-hieu/vietmap/).
+Các gói: [Pro 1 năm](https://shopbanquyen.com/vietmap-live-pro-1-nam/), [Pro 2 năm](https://shopbanquyen.com/mua-vietmap-live-pro-2-nam/), [Plus 2 năm](https://shopbanquyen.com/vietmap-live-plus-2-nam/), [Plus 3 năm](https://shopbanquyen.com/vietmap-live-plus-3-nam/). Xem thêm tại [trang Vietmap trên ShopBanQuyen.Com](https://shopbanquyen.com/thuong-hieu/vietmap/).
