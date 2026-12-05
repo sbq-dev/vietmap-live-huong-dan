@@ -26,4 +26,4 @@ Một số đợt khuyến mãi có tặng Omni khi mua Pro. Xem khuyến mãi h
 
 Mã nhập **một lần**, đi theo số điện thoại đăng ký, mỗi lúc chỉ dùng trên một điện thoại. Chi tiết: [Kích hoạt Vietmap Live](kich-hoat.md).
 
-Các gói: [Pro 1 năm](https://shopbanquyen.com/vietmap-live-pro-1-nam/), [Pro 2 năm](https://shopbanquyen.com/mua-vietmap-live-pro-2-nam/), [Plus 2 năm](https://shopbanquyen.com/vietmap-live-plus-2-nam/), [Plus 3 năm](https://shopbanquyen.com/vietmap-live-plus-3-nam/). Xem thêm tại [trang Vietmap trên ShopBanQuyen.Com](https://shopbanquyen.com/thuong-hieu/vietmap/).
+Các gói: [Vietmap Live Pro 1 Năm](https://shopbanquyen.com/vietmap-live-pro-1-nam/), [Vietmap Live Pro 2 Năm](https://shopbanquyen.com/mua-vietmap-live-pro-2-nam/), [Vietmap Live Plus 2 Năm](https://shopbanquyen.com/vietmap-live-plus-2-nam/), [Vietmap Live Plus 3 Năm](https://shopbanquyen.com/vietmap-live-plus-3-nam/). Xem thêm tại [trang Vietmap trên ShopBanQuyen.Com](https://shopbanquyen.com/thuong-hieu/vietmap/).
